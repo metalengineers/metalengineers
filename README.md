@@ -16,14 +16,14 @@ That’s basically it! Feel free to interact with me or C+H! I love to chat, but
 Fun fact! My user is named after the Gary Numan songs Metal and Engineers! :-)<br>
 <p align="center">
   <a href="https://www.last.fm/user/junometricals"><img src="https://64.media.tumblr.com/037e8ecc7cb8949eadb05b68535385b3/62d023f1aad38884-c2/s540x810/2ae29a11a7d5d522ad59c1d16afa9a090a5aa9eb.png"/></a>
+<p align=“center”>
+  anyways go read V for Vendetta and check out my crappy music taste below
+  <a href="https://www.last.fm/user/junometricals">
+  <img src="https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=junometricals&amp;count=10&amp;radius=0&amp;footer=wave" alt="Last.fm recently played" width="400" />
+</a>
 </p>
-also, check out my crappy music taste below
-</p>
-<p align="center">
-  <img src="https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=junometricals"/>
 
-  anyways please go read v for vendetta
-</p>
+
 
 
 <!--
