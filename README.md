@@ -17,26 +17,12 @@ Fun fact! My user is named after the Gary Numan songs Metal and Engineers! :-)<b
 <p align="center">
   <a href="https://www.last.fm/user/junometricals"><img src="https://64.media.tumblr.com/037e8ecc7cb8949eadb05b68535385b3/62d023f1aad38884-c2/s540x810/2ae29a11a7d5d522ad59c1d16afa9a090a5aa9eb.png"/></a>
 <p align=“center”>
-  anyways go read V for Vendetta and check out my crappy music taste below
+<details>
+  <summary>lastfm recently played</summary>
   <a href="https://www.last.fm/user/junometricals">
   <img src="https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=junometricals&amp;count=10&amp;radius=0&amp;footer=wave" alt="Last.fm recently played" width="400" />
 </a>
+</details>
+
 </p>
 THANK YOU @marvelous-pt FOR MAKING ME PONYTOWN’S JONATHAN CRANE!!! This makes me very happy 🥹 if anyone else wants to twin with me that’s ok we can all be litl hroos 
-
-
-
-<!--
-**metalengineers/metalengineers** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
